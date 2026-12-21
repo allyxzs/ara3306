@@ -1,0 +1,10 @@
+name: ara3306
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Fibonacci & Golden Ratio Pattern Finder — spots the pattern in golden ratio from three values and predicts a later term (ARA 3306, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3306:
+    main: src/main.cr
