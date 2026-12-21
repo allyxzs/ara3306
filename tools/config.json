@@ -1,0 +1,33 @@
+{
+ "n": 3306,
+ "name": "Fibonacci & Golden Ratio Pattern Finder",
+ "function": "spots the pattern in golden ratio from three values and predicts a later term",
+ "palette": "#fbbf24",
+ "layout": "split",
+ "port": 33060,
+ "defaults": [
+  1.0,
+  2.6180000000000003,
+  5.854,
+  12.0
+ ],
+ "result": [
+  107.79,
+  1.62,
+  1.62,
+  2.43
+ ],
+ "inputs": [
+  "First value",
+  "Second value",
+  "Third value",
+  "Predict term number"
+ ],
+ "outputs": [
+  "Predicted term",
+  "First jump",
+  "Jump growth",
+  "Average jump"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M60 60 m0 -6 a6 6 0 0 1 6 6 a12 12 0 0 1 -12 12 a24 24 0 0 1 -24 -24 a42 42 0 0 1 42 -42\" fill=\"none\" stroke=\"#fbbf24\" stroke-width=\"7\"/></svg>"
+}
